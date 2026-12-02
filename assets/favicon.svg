@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#FFF4E6"/>
+  <g transform="translate(40 30) scale(0.84)">
+  <g id="leaves">
+    <path d="M256 172 C232 132 234 92 256 58 C278 92 280 132 256 172Z" fill="#3FAE5A"/>
+    <path d="M256 172 C232 132 234 92 256 58 C278 92 280 132 256 172Z" fill="#35A04F" transform="rotate(-34 256 172)"/>
+    <path d="M256 172 C232 132 234 92 256 58 C278 92 280 132 256 172Z" fill="#2E8B47" transform="rotate(34 256 172)"/>
+    <path d="M256 168 V96" stroke="#2E8B47" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M162 160 H350 Q406 160 406 216 V384 Q406 420 380 436 L276 488 Q256 498 236 488 L132 436 Q106 420 106 384 V216 Q106 160 162 160 Z" fill="#F28C28"/>
+  <path d="M162 160 H350 Q406 160 406 216 V240 Q406 184 350 184 H162 Q106 184 106 240 V216 Q106 160 162 160 Z" fill="#F7A650"/>
+  <g stroke="#D9701A" stroke-width="9" stroke-linecap="round">
+    <path d="M122 262 H150"/><path d="M122 372 H144"/><path d="M390 400 H366"/><path d="M390 300 H370"/>
+  </g>
+  <path d="M166 318 L198 302 L236 392 L282 232 H352" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="302" cy="292" r="12" fill="#3B2314"/>
+  <circle cx="338" cy="292" r="12" fill="#3B2314"/>
+  <circle cx="306" cy="288" r="4" fill="#FFFFFF"/>
+  <circle cx="342" cy="288" r="4" fill="#FFFFFF"/>
+  <path d="M298 324 Q320 346 342 324" fill="none" stroke="#3B2314" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

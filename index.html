@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Squarrot — Embedded Engineering & Consultancy</title>
+  <meta name="description" content="Squarrot is an embedded engineering consultancy. Architecture advice, firmware development, code reviews and debugging for hardware teams that need to ship.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="Squarrot home">
+        <img src="assets/squarrot-mark.svg" alt="" width="28" height="40">
+        <span class="wordmark">Squ<span>arrot</span></span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#why">Why us</a>
+        <a href="#approach">Approach</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn-small">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Embedded engineering &amp; consultancy</p>
+          <h1>We get to the <span class="hl">root</span> of your embedded problems.</h1>
+          <p class="lead">
+            Firmware that crashes in the field. An architecture that won't scale to the next product.
+            A deadline that's closer than the finish line. Squarrot helps hardware teams design,
+            debug and ship reliable embedded systems — with direct, engineer-to-engineer advice.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Book a free intro call</a>
+            <a href="#services" class="btn btn-ghost">See what we do →</a>
+          </div>
+          <ul class="hero-points">
+            <li>Free 30-minute first call</li>
+            <li>NDA before we talk details</li>
+            <li>You own all code &amp; docs</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="terminal">
+            <div class="terminal-bar"><i></i><i></i><i></i><span>uart0 @ 115200</span></div>
+            <pre class="terminal-body" id="terminal"><span class="t-dim">[boot] reset cause: WATCHDOG</span>
+<span class="t-err">[hardfault] PC=0x0800_3F2A  LR=0xFFFF_FFF9</span>
+<span class="t-dim">[boot] reset cause: WATCHDOG</span>
+<span class="t-prompt">$</span> squarrot --diagnose
+<span class="t-ok">✓</span> stack overflow in <span class="t-hl">sensor_task</span> (512 B)
+<span class="t-ok">✓</span> ISR priority inversion on <span class="t-hl">SPI1</span>
+<span class="t-ok">✓</span> fix applied, soak test 72h: <span class="t-ok">PASS</span>
+<span class="t-prompt">$</span> <span class="cursor">▌</span></pre>
+          </div>
+          <div class="equation">
+            <span>√</span><span class="eq-in">problem</span><span class="eq-eq">=</span><span class="eq-out">shipped product</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STRIP -->
+    <section class="tech-strip" aria-label="Technologies">
+      <div class="container">
+        <p>At home in</p>
+        <ul>
+          <li>C / C++</li><li>Rust</li><li>ARM Cortex-M</li><li>STM32</li><li>ESP32</li><li>nRF52 / nRF53</li>
+          <li>FreeRTOS</li><li>Zephyr</li><li>Embedded Linux</li><li>BLE</li><li>CAN</li><li>Modbus</li>
+          <li>I²C · SPI · UART</li><li>Low power</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Services</p>
+          <h2>Embedded expertise, exactly where you need it</h2>
+          <p>From a single architecture review to hands-on firmware work. Pick what fits — we'll tell you honestly if you don't need us.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card card-feature">
+            <div class="card-icon">🧭</div>
+            <h3>Embedded advice &amp; architecture</h3>
+            <p>Choosing an MCU, an RTOS or a connectivity stack is a decision you'll live with for years. We help you make it with confidence: requirements, trade-offs, a clear architecture and a roadmap your team can execute.</p>
+            <ul class="ticks">
+              <li>MCU, RTOS &amp; toolchain selection</li>
+              <li>Firmware architecture &amp; module design</li>
+              <li>Technical second opinion before you commit</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🔍</div>
+            <h3>Code &amp; design reviews</h3>
+            <p>A fresh pair of expert eyes on your firmware. You get a clear report with prioritised findings — reliability, safety, memory, timing and maintainability.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🐞</div>
+            <h3>Debugging &amp; rescue</h3>
+            <p>Random resets, hard faults, race conditions, that one bug that only shows up on Tuesdays. We dig in with the debugger and the scope until it's found and fixed.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">⚙️</div>
+            <h3>Firmware development</h3>
+            <p>Drivers, BSPs, RTOS applications, bootloaders and OTA updates. Clean, tested and documented C/C++ that your team can maintain after we're gone.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🔌</div>
+            <h3>Hardware bring-up</h3>
+            <p>First boards on the bench? We get peripherals talking, validate your design and feed findings back to the hardware team before the next spin.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">📡</div>
+            <h3>Connectivity &amp; IoT</h3>
+            <p>BLE, Wi-Fi, CAN, Modbus, MQTT and friends. Robust communication between your device, your gateway and your cloud.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🔋</div>
+            <h3>Low-power optimisation</h3>
+            <p>Battery life measured in weeks instead of years? We profile, tune sleep modes and rethink duty cycles until the numbers add up.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🧪</div>
+            <h3>Testing &amp; firmware CI</h3>
+            <p>Unit tests on the host, hardware-in-the-loop, automated builds. So every release is less exciting — in the best possible way.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section id="why" class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Why Squarrot</p>
+          <h2>Small on purpose. Serious about engineering.</h2>
+          <p>No sales team, no layers of project managers. When you work with Squarrot, you talk directly to the engineer who does the work.</p>
+        </div>
+        <div class="why-grid">
+          <div class="why">
+            <span class="why-num">01</span>
+            <h3>Engineer to engineer</h3>
+            <p>You explain the problem once, to the person solving it. No translation layers, no lost context.</p>
+          </div>
+          <div class="why">
+            <span class="why-num">02</span>
+            <h3>Fast to start</h3>
+            <p>A small team means short lines. We can usually start within days, not months.</p>
+          </div>
+          <div class="why">
+            <span class="why-num">03</span>
+            <h3>Honest advice</h3>
+            <p>If an off-the-shelf module does the job, we'll tell you. We'd rather save you money than bill you hours.</p>
+          </div>
+          <div class="why">
+            <span class="why-num">04</span>
+            <h3>No lock-in</h3>
+            <p>You own every line of code and every document. Everything is handed over so your team can carry on without us.</p>
+          </div>
+          <div class="why">
+            <span class="why-num">05</span>
+            <h3>Clear scope, clear price</h3>
+            <p>Fixed-scope proposals where possible, so you know what you get and what it costs before we start.</p>
+          </div>
+          <div class="why">
+            <span class="why-num">06</span>
+            <h3>Built to last</h3>
+            <p>Readable code, sensible architecture and documentation that is actually useful. Firmware that survives its second year.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section id="approach" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How we work</p>
+          <h2>From first call to working firmware</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Intro call</h3>
+            <p>A free, no-strings 30-minute call. You tell us what's going on; we tell you honestly whether and how we can help.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Deep dive</h3>
+            <p>Under NDA, we look at your requirements, schematics or code to understand the real problem — not just the symptoms.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Proposal</h3>
+            <p>A concrete plan with scope, deliverables, timeline and price. No surprises.</p>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <h3>Build &amp; advise</h3>
+            <p>We get to work, with short feedback loops and regular demos on real hardware.</p>
+          </li>
+          <li>
+            <span class="step-num">5</span>
+            <h3>Handover</h3>
+            <p>Code, documentation and a walkthrough for your team. Optional support afterwards.</p>
+          </li>
+        </ol>
+
+        <div class="models">
+          <div class="model">
+            <h3>Advice sprint</h3>
+            <p class="model-sub">1 – 5 days</p>
+            <p>Architecture review, code audit or a technical second opinion. Ends with a clear written report and recommendations.</p>
+          </div>
+          <div class="model model-hl">
+            <span class="badge">Most common</span>
+            <h3>Project</h3>
+            <p class="model-sub">Fixed scope</p>
+            <p>A well-defined piece of work — a driver, a bootloader, a bring-up, a bug hunt — delivered end to end.</p>
+          </div>
+          <div class="model">
+            <h3>Embedded partner</h3>
+            <p class="model-sub">Ongoing</p>
+            <p>A set number of days per month. Your on-call embedded expert for questions, reviews and development.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section-cream">
+      <div class="container about-grid">
+        <div class="about-mascot">
+          <img src="assets/squarrot-mark.svg" alt="The Squarrot mascot: a square carrot with a square-root symbol" width="220" height="311">
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">About</p>
+          <h2>Why a square carrot?</h2>
+          <p>
+            Because we like getting to the <strong>root</strong> of things — and because engineering doesn't
+            have to be boring. Squarrot is a young, independent embedded consultancy from the Netherlands,
+            founded by an embedded engineer who enjoys nothing more than a tricky problem, a logic analyser
+            and a cup of coffee.
+          </p>
+          <p>
+            We work with start-ups building their first connected product, and with established companies
+            that need extra embedded expertise for a while. Remote wherever it makes sense, on-site
+            whenever the hardware asks for it.
+          </p>
+          <p class="about-sign">Serious engineering. Slightly silly name.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container narrow">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Good questions</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Is my project too small for you?</summary>
+            <p>Probably not. A one-day code review or a single tricky bug is a perfectly good reason to get in touch.</p>
+          </details>
+          <details>
+            <summary>Do you sign an NDA?</summary>
+            <p>Yes, happily — before you share any details about your product.</p>
+          </details>
+          <details>
+            <summary>Do you work remotely or on-site?</summary>
+            <p>Both. Most advice and development works fine remotely. For bring-up and hardware debugging we're happy to come by, or you can ship us a board.</p>
+          </details>
+          <details>
+            <summary>Who owns the code you write?</summary>
+            <p>You do. All source code, documentation and intellectual property created for your project are yours.</p>
+          </details>
+          <details>
+            <summary>Can you work alongside our existing team?</summary>
+            <p>Absolutely — that's often the best setup. We slot into your repo, your tools and your way of working.</p>
+          </details>
+          <details>
+            <summary>What does it cost?</summary>
+            <p>It depends on the scope. After the free intro call you'll get a clear proposal with a fixed price or a day rate, so you always know where you stand.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-dark contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Stuck on something embedded?</h2>
+          <p class="lead">Tell us what you're working on. You'll get a reply within one business day — from an engineer, not a sales bot.</p>
+          <ul class="contact-list">
+            <li><span>✉</span><a href="mailto:hello@squarrot.com">hello@squarrot.com</a></li>
+            <li><span>📍</span>The Netherlands · remote &amp; on-site</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <label>Name
+            <input type="text" name="name" required autocomplete="name">
+          </label>
+          <label>Email
+            <input type="email" name="email" required autocomplete="email">
+          </label>
+          <label>Company <span class="opt">(optional)</span>
+            <input type="text" name="company" autocomplete="organization">
+          </label>
+          <label>What can we help with?
+            <textarea name="message" rows="5" required placeholder="E.g. our STM32 board resets randomly under load…"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-note" id="form-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#top" class="brand">
+        <img src="assets/squarrot-mark.svg" alt="" width="22" height="31">
+        <span class="wordmark">Squ<span>arrot</span></span>
+      </a>
+      <p>Embedded engineering &amp; consultancy · The Netherlands</p>
+      <p>© <span id="year">2026</span> Squarrot</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
